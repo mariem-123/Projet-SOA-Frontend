@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "npm",
+      "script": "start",
+      "label": "npm: start (Vite)",
+      "isBackground": true,
+      "problemMatcher": {
+        "base": "$tsc",
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "vite --host",
+          "endsPattern": "localhost:5173"
+        }
+      }
+    },
+    {
+      "type": "npm",
+      "script": "build",
+      "label": "npm: build (React)",
+      "problemMatcher": []
+    },
+    {
+      "type": "npm",
+      "script": "test",
+      "label": "npm: test (Vitest)",
+      "problemMatcher": []
+    }
+  ]
+}

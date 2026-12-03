@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Hôtelia (Vite)",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "preLaunchTask": "npm: start (Vite)",
+      "url": "http://localhost:5173/"
+    }
+  ]
+}
